@@ -1,0 +1,3 @@
+
+Los algoritmos reciben datos de entrada, los procesan mediante una secuencia lógica de operaciones y producen una salida o resultado.
+

@@ -1,0 +1,13 @@
+pedro 1
+ana 1
+luis 1
+carla 1
+sofia 1
+pedro 1
+juan 1
+ana 1
+carla 1
+sofia 1
+pedro 1
+maria 1
+ana 1

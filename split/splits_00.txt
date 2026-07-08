@@ -1,0 +1,3 @@
+Un algoritmo es un conjunto ordenado y finito de pasos o instrucciones que permiten resolver un problema o realizar una tarea específica.
+
+Cada paso debe ser claro, preciso y no debe generar ambigüedad, de manera que cualquier persona o máquina que lo siga llegue al mismo resultado.

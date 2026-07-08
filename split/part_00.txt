@@ -1,0 +1,7 @@
+﻿Un algoritmo es un conjunto ordenado y finito de pasos o instrucciones que permiten resolver un problema o realizar una tarea especÃ­fica.
+
+Cada paso debe ser claro, preciso y no debe generar ambigÃ¼edad, de manera que cualquier persona o mÃ¡quina que lo siga llegue al mismo resultado.
+
+Los algoritmos reciben datos de entrada, los procesan mediante una secuencia lÃ³gica de operaciones y producen una salida o resultado.
+
+Son la base fundamental de la programaciÃ³n y la informÃ¡tica, ya que todo programa de computadora estÃ¡ construido a partir de uno o varios algoritmos que definen cÃ³mo se deben ejecutar las tareas.

@@ -1,0 +1,12 @@
+RESULTADOS - Accesos fuera del horario laboral (08:00-18:00)
+============================================================
+ana 8 //número de accesos fuera de horario laboral
+pedro 8 //número de accesos fuera de horario laboral
+sofia 8 //número de accesos fuera de horario laboral
+carla 8 //número de accesos fuera de horario laboral
+luis 5 //número de accesos fuera de horario laboral
+juan 5 //número de accesos fuera de horario laboral
+maria 5 //número de accesos fuera de horario laboral
+diego 4 //número de accesos fuera de horario laboral
+------------------------------------------------------------
+TOTAL: 51 accesos fuera del horario laboral

@@ -1,0 +1,1 @@
+Son la base fundamental de la programación y la informática, ya que todo programa de computadora está construido a partir de uno o varios algoritmos que definen cómo se deben ejecutar las tareas.
