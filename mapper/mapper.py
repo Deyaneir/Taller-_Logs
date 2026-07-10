@@ -2,7 +2,7 @@ import sys
 
 # ------------------------------------------------------------
 # FASE MAP: Filtra accesos fuera del horario laboral (08:00-18:00)
-# y emite pares (usuario, 1) por cada acceso fuera de horario.
+# y emite (usuario, fecha, hora) por cada acceso fuera de horario.
 # ------------------------------------------------------------
 
 def is_outside_office_hour(time_str):
@@ -24,9 +24,10 @@ def main():
             if len(parts) < 3:
                 continue
             user = parts[0]
-            time_str = parts[2]
-            if is_outside_office_hour(time_str):
-                results.append(f"{user} 1\n")
+            fecha = parts[1]
+            hora = parts[2]
+            if is_outside_office_hour(hora):
+                results.append(f"{user} {fecha} {hora}\n")
 
     with open(output_file, 'w') as f:
         f.writelines(results)

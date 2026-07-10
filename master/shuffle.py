@@ -3,8 +3,9 @@ import sys
 
 # ------------------------------------------------------------
 # FASE DE SHUFFLE / PARTICIÓN: Lee las salidas de todos los
-# mappers y redistribuye los pares (usuario, 1) a los N reducers
-# usando hash del nombre de usuario como clave de partición.
+# mappers y redistribuye los registros (usuario, fecha, hora)
+# a los N reducers usando hash del nombre de usuario como
+# clave de partición.
 # ------------------------------------------------------------
 
 def main():
@@ -24,7 +25,7 @@ def main():
         if f.startswith("mapper_") and f.endswith(".txt")
     ])
 
-    total_pairs = 0
+    total_registros = 0
     for mapper_file in mapper_files:
         filepath = os.path.join(mapper_output_dir, mapper_file)
         with open(filepath, 'r') as f:
@@ -33,19 +34,18 @@ def main():
                 if not line:
                     continue
                 parts = line.split()
-                if len(parts) < 2:
+                if len(parts) < 3:
                     continue
                 user = parts[0]
-                count = parts[1]
                 reducer_idx = abs(sum(ord(c) for c in user)) % num_reducers
-                reducer_files[reducer_idx].write(f"{user} {count}\n")
-                total_pairs += 1
+                reducer_files[reducer_idx].write(f"{line}\n")
+                total_registros += 1
         print(f"  Procesado: {mapper_file}")
 
     for f in reducer_files:
         f.close()
 
-    print(f"Shuffle completado: {total_pairs} pares distribuidos en {num_reducers} reducers")
+    print(f"Shuffle completado: {total_registros} registros distribuidos en {num_reducers} reducers")
     for i in range(num_reducers):
         fpath = os.path.join(reducer_input_dir, f"reducer_in_{i:02d}.txt")
         size = os.path.getsize(fpath)
